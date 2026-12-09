@@ -20,6 +20,7 @@ def validate(text):
     assert "can opener" in text, "the review's verdict targets the can opener"
 
 
+# The review is one line; the cat does not do follow-ups.
 def main():
     validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
