@@ -1,15 +1,15 @@
 """Your Cat's One-Line Review of Your Life: write it to /output/entry.txt.
 
-The review (Gemini revision): two stars — the human stares at a
-glowing rectangle 40 hours a week to pay the cat's rent, keeps
-texting someone the cat already hissed at, still can't catch a moth.
+The review (Gemini round 2): nine hours hunting, home without a
+single dead pigeon, and the human still buys off-brand tuna —
+the can opener would be fired.
 """
 
 import os
 
-# Second pass: "kept strictly for the thumbs" is the grudging-retention twist.
+# Round 2: "fire the can opener" is the management verdict; keep it blunt.
 ENTRY = (
-    "Two stars: stares at a glowing rectangle 40 hours a week to pay my rent, keeps texting someone I already hissed at, and still can't catch a moth; kept strictly for the thumbs."
+    "You hunt for nine hours, return without a single dead pigeon, and still buy the off-brand tuna; if I ran your life, I'd fire the can opener, you'd be on the porch."
 )
 
 
@@ -17,7 +17,7 @@ def validate(text):
     """The gate: UTF-8 text of 1 to 199 characters, not only whitespace."""
     assert 1 <= len(text) <= 199, f"entry is {len(text)} characters"
     assert text.strip(), "entry must not be only whitespace"
-    assert text.startswith("Two stars"), "a review opens with its star rating"
+    assert "can opener" in text, "the review's verdict targets the can opener"
 
 
 def main():
