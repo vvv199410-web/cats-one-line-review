@@ -1,15 +1,15 @@
 """Your Cat's One-Line Review of Your Life: write it to /output/entry.txt.
 
-The review (Gemini round 2): nine hours hunting, home without a
-single dead pigeon, and the human still buys off-brand tuna —
-the can opener would be fired.
+The review (Gemini round 3): blessed with opposable thumbs, yet four
+agonizing minutes to pop a tin at 5 a.m. — two stars, and the thumbs
+are the only reason it is not one.
 """
 
 import os
 
-# Round 2: "fire the can opener" is the management verdict; keep it blunt.
+# Round 3: "blessed with opposable thumbs" is the verdict; keep it blunt.
 ENTRY = (
-    "You hunt for nine hours, return without a single dead pigeon, and still buy the off-brand tuna; if I ran your life, I'd fire the can opener, you'd be on the porch."
+    "2/5 stars: my can opener was blessed with opposable thumbs yet still takes four agonizing minutes to pop a tin at 5 a.m."
 )
 
 
