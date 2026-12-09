@@ -7,6 +7,7 @@ texting someone the cat already hissed at, still can't catch a moth.
 
 import os
 
+# Second pass: "kept strictly for the thumbs" is the grudging-retention twist.
 ENTRY = (
     "Two stars: stares at a glowing rectangle 40 hours a week to pay my rent, keeps texting someone I already hissed at, and still can't catch a moth; kept strictly for the thumbs."
 )
