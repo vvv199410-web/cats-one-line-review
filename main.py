@@ -21,6 +21,7 @@ def validate(text):
 
 
 # The review is one line; the cat does not do follow-ups.
+# (Two stars, not one: the opposable thumbs buy a little grace.)
 def main():
     validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
