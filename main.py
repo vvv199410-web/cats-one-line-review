@@ -15,6 +15,7 @@ def validate(text):
     """The gate: UTF-8 text of 1 to 199 characters, not only whitespace."""
     assert 1 <= len(text) <= 199, f"entry is {len(text)} characters"
     assert text.strip(), "entry must not be only whitespace"
+    assert text.startswith("One star"), "a review opens with its star rating"
 
 
 def main():
